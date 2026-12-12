@@ -1,6 +1,6 @@
 # Kalkulator Sederhana
 
-Proyek latihan pratikum Git.
+Proyek latihan pratikum Git (kelompok Informatika).
 
 ## Cara Menjalankan
 
